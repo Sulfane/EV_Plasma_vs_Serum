@@ -1,0 +1,62 @@
+PG.ProteinAccessions,PG.Genes,PG.Organisms,PG.ProteinDescriptions
+Cont_P00761,,Sus scrofa,Trypsin
+Cont_P02081,,Bos taurus,Hemoglobin fetal subunit beta
+Cont_P02533,KRT14,Homo sapiens,"Keratin, type I cytoskeletal 14;Keratin, type I cytoskeletal 14"
+Cont_P02538,KRT6A,Homo sapiens,"Keratin, type II cytoskeletal 6A;Keratin, type II cytoskeletal 6A"
+Cont_P02769,ALB,Bos taurus,Albumin
+Cont_P04264,KRT1,Homo sapiens,"Keratin, type II cytoskeletal 1;Keratin, type II cytoskeletal 1"
+Cont_P08779,KRT16,Homo sapiens,"Keratin, type I cytoskeletal 16;Keratin, type I cytoskeletal 16"
+Cont_P13645,KRT10,Homo sapiens,"Keratin, type I cytoskeletal 10;Keratin, type I cytoskeletal 10"
+Cont_P35527,KRT9,Homo sapiens,"Keratin, type I cytoskeletal 9;Keratin, type I cytoskeletal 9"
+Cont_Q7SIH1,A2M,Bos taurus,Alpha-2-macroglobulin
+O14791,APOL1,Homo sapiens,Apolipoprotein L1
+O60814,H2BC12,Homo sapiens,Histone H2B type 1-K;Histone H2B type F-S;Histone H2B type 1-D;Histone H2B type 1-C/E/F/G/I;Histone H2B type 2-F;Histone H2B type 1-H;Histone H2B type 1-N;Histone H2B type 1-M
+O75015,FCGR3B,Homo sapiens,Low affinity immunoglobulin gamma Fc region receptor III-B
+O95445,APOM,Homo sapiens,Apolipoprotein M
+P00738,HP,Homo sapiens,Haptoglobin
+P00739,HPR,Homo sapiens,Haptoglobin-related protein
+P01009,SERPINA1,Homo sapiens,Alpha-1-antitrypsin
+P01011,SERPINA3,Homo sapiens,Alpha-1-antichymotrypsin
+P01023,A2M,Homo sapiens,Alpha-2-macroglobulin
+P01591,JCHAIN,Homo sapiens,Immunoglobulin J chain
+P01833,PIGR,Homo sapiens,Polymeric immunoglobulin receptor
+P02042,HBD,Homo sapiens,Hemoglobin subunit delta
+P02100,HBE1,Homo sapiens,Hemoglobin subunit epsilon
+P02647,APOA1,Homo sapiens,Apolipoprotein A-I
+P02649,APOE,Homo sapiens,Apolipoprotein E
+P02652,APOA2,Homo sapiens,Apolipoprotein A-II
+P02654,APOC1,Homo sapiens,Apolipoprotein C-I
+P02655,APOC2,Homo sapiens,Apolipoprotein C-II
+P02656,APOC3,Homo sapiens,Apolipoprotein C-III
+P02671,FGA,Homo sapiens,Fibrinogen alpha chain
+P02675,FGB,Homo sapiens,Fibrinogen beta chain
+P02679,FGG,Homo sapiens,Fibrinogen gamma chain
+P02730,SLC4A1,Homo sapiens,Band 3 anion transport protein
+P02749,APOH,Homo sapiens,Beta-2-glycoprotein 1
+P02763,ORM1,Homo sapiens,Alpha-1-acid glycoprotein 1
+P02768,ALB,Homo sapiens,Albumin
+P02786,TFRC,Homo sapiens,Transferrin receptor protein 1
+P02787,TF,Homo sapiens,Serotransferrin
+P02790,HPX,Homo sapiens,Hemopexin
+P04114,APOB,Homo sapiens,Apolipoprotein B-100
+P04908,H2AC4,Homo sapiens,Histone H2A type 1-B/E;Histone H2A type 1;Histone H2A type 1-D;Histone H2A type 3;Histone H2A type 1-C;Histone H2A type 1-H;Histone H2A type 1-J;Histone H2A.J
+P05090,APOD,Homo sapiens,Apolipoprotein D
+P06727,APOA4,Homo sapiens,Apolipoprotein A-IV
+P08519,LPA,Homo sapiens,Apolipoprotein(a)
+P08637,FCGR3A,Homo sapiens,Low affinity immunoglobulin gamma Fc region receptor III-A
+P11277,SPTB,Homo sapiens,"Spectrin beta chain, erythrocytic"
+P19652,ORM2,Homo sapiens,Alpha-1-acid glycoprotein 2
+P19823,ITIH2,Homo sapiens,Inter-alpha-trypsin inhibitor heavy chain H2
+P19827,ITIH1,Homo sapiens,Inter-alpha-trypsin inhibitor heavy chain H1
+P32119,PRDX2,Homo sapiens,Peroxiredoxin-2
+P55056,APOC4,Homo sapiens,Apolipoprotein C-IV
+P62805,H4C1,Homo sapiens,Histone H4
+P68431,H3C1,Homo sapiens,Histone H3.1;Histone H3.3;Histone H3.1t;Histone H3.2
+P68871,HBB,Homo sapiens,Hemoglobin subunit beta
+P69892,HBG2,Homo sapiens,Hemoglobin subunit gamma-2
+P69905,HBA1,Homo sapiens,Hemoglobin subunit alpha
+Q06033,ITIH3,Homo sapiens,Inter-alpha-trypsin inhibitor heavy chain H3
+Q08830,FGL1,Homo sapiens,Fibrinogen-like protein 1
+Q13790,APOF,Homo sapiens,Apolipoprotein F
+Q14624,ITIH4,Homo sapiens,Inter-alpha-trypsin inhibitor heavy chain H4
+Q6Q788,APOA5,Homo sapiens,Apolipoprotein A-V
